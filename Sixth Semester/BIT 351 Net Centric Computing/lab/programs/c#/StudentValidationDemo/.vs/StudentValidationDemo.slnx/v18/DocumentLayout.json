@@ -42,7 +42,8 @@
               "RelativeToolTip": "StudentValidationDemo\\Program.cs",
               "ViewState": "AgIAAAkAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-22T09:40:50.462Z"
+              "WhenOpened": "2026-07-22T09:40:50.462Z",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
@@ -54,7 +55,8 @@
               "RelativeToolTip": "StudentValidationDemo\\Views\\Student\\Success.cshtml",
               "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-07-22T09:39:51.116Z"
+              "WhenOpened": "2026-07-22T09:39:51.116Z",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
@@ -66,7 +68,8 @@
               "RelativeToolTip": "StudentValidationDemo\\Views\\Student\\Create.cshtml",
               "ViewState": "AgIAACEAAAAAAAAAAAAAAEgAAAAHAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-07-22T09:39:12.861Z"
+              "WhenOpened": "2026-07-22T09:39:12.861Z",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
@@ -78,7 +81,8 @@
               "RelativeToolTip": "StudentValidationDemo\\Controllers\\StudentController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-22T09:36:55.399Z"
+              "WhenOpened": "2026-07-22T09:36:55.399Z",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
@@ -91,7 +95,8 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAA4AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-07-22T09:31:35.656Z",
-              "EditorCaption": ""
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
             }
           ]
         }
